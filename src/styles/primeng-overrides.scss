@@ -1,0 +1,64 @@
+// PrimeNG Component Overrides
+
+.p-toolbar {
+  height: 72px;
+  border: none;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.p-sidebar {
+  border-left: 1px solid #e0e0e0;
+
+  .p-sidebar-content {
+    padding: 0;
+  }
+
+  &.mobile-sidebar {
+    width: 280px;
+  }
+}
+
+.p-button.p-button-text {
+  color: #666;
+
+  &:hover {
+    background-color: #f8f9fa;
+    color: #333;
+  }
+}
+
+.p-menu {
+  border: none;
+  box-shadow: none;
+  display: flex;
+  justify-content: flex-end;
+
+  .p-menu-list {
+    padding: 0;
+  }
+
+  .p-menu-item-conten {
+    margin-bottom: 1rem;
+  }
+
+  .p-menuitem-link {
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+
+    &:hover {
+      background-color: #f8f9fa;
+    }
+  }
+}
+
+.p-drawer-content {
+  border: 1px solid lightgray;
+  background-color: #fff;
+
+}
